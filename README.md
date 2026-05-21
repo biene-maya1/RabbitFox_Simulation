@@ -4,6 +4,8 @@ A modular predator-prey simulation written in C++ featuring foxes, rabbits, and 
 
 The project combines object-oriented programming, simulation systems, modular architecture, and graphical rendering with SFML.
 
+![Simulation Screenshot](images/simulation.png)
+
 ---
 
 ## Features
